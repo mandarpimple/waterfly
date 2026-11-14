@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 72px;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-white font-sans text-slate-700 antialiased;
+  }
+  :focus-visible {
+    @apply outline-none ring-2 ring-sea ring-offset-2 ring-offset-white;
+  }
+  .on-dark :focus-visible {
+    @apply ring-white ring-offset-sea;
+  }
+  .on-dark .on-light :focus-visible {
+    @apply ring-sea ring-offset-white;
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+  }
+  .section {
+    @apply py-20 sm:py-24 lg:py-28;
+  }
+
+  /* square, small-caps buttons */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 border px-6 py-3 text-xs font-semibold uppercase tracking-[0.12em] transition duration-200;
+  }
+  .btn-solid {
+    @apply btn border-sea bg-sea text-white hover:border-sea-dark hover:bg-sea-dark;
+  }
+  .btn-line {
+    @apply btn border-sea text-sea hover:bg-sea hover:text-white;
+  }
+  .btn-white {
+    @apply btn border-white bg-white text-sea hover:bg-sea-light;
+  }
+  .btn-line-white {
+    @apply btn border-white text-white hover:bg-white hover:text-sea;
+  }
+
+  .input {
+    @apply w-full border border-slate-300 bg-white px-4 py-3 text-sm text-slate-800 placeholder-slate-400 transition focus:border-sea focus:outline-none focus:ring-1 focus:ring-sea;
+  }
+}
+
+/* Scroll reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* gentle bob for product bottles */
+.bottle-float {
+  animation: bottleFloat 7s ease-in-out infinite;
+}
+@keyframes bottleFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

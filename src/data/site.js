@@ -1,0 +1,109 @@
+/* ------------------------------------------------------------------
+ * Business details and content arrays.
+ * Edit this file to change contact info, client logos, gallery photos
+ * and testimonials. All UI text lives in src/i18n/translations.js.
+ * ------------------------------------------------------------------ */
+
+export const site = {
+  // Put your logo at /public/logo.png (the circular navy badge).
+  logo: '/logo.png',
+
+  whatsappNumber: '916359123765',
+  whatsappMessage: "Hi Waterfly, I'd like a quote for custom bottles.",
+  phoneDisplay: '+91 63591 23765',
+  phoneHref: 'tel:+916359123765',
+  instagramHandle: '@waterfly_sk',
+  instagramUrl: 'https://instagram.com/waterfly_sk',
+}
+
+export const waLink = (message = site.whatsappMessage) =>
+  `https://wa.me/${site.whatsappNumber}?text=${encodeURIComponent(message)}`
+
+/* Bottle sizes offered in the contact form dropdown.
+ * Add or remove entries freely; add a matching label under `sizes` in translations.js. */
+export const bottleSizes = [
+  { id: '200ml', value: '200ml' },
+  { id: '500ml', value: '500ml' },
+  { id: '700ml', value: '700ml' },
+  { id: '1l', value: '1 Litre' },
+  { id: 'other', value: 'Other / not sure' },
+]
+
+/* Client strip (scrolls under the hero).
+ * Set `logo` to an image path (e.g. '/clients/acao.png') to show a real logo;
+ * while `logo` is null the name is shown as text. */
+export const clients = [
+  { name: 'Acao Artisanal Chocolates', logo: null },
+  { name: 'Farmacia Healthcare', logo: null },
+  { name: 'Patel Sev-Usad', logo: null },
+  { name: 'The Desi Chinese', logo: null },
+  { name: "God's Plan Brew & Bistro", logo: null },
+  { name: 'Make A Break', logo: null },
+  { name: 'Wakefit', logo: null },
+  { name: 'CafeIN', logo: null },
+  { name: 'Reva', logo: null },
+  { name: 'Suma', logo: null },
+  { name: 'Times Cafe', logo: null },
+  { name: 'Legacy', logo: null },
+  { name: 'GSFC University', logo: null },
+  { name: 'Hariom Dalbati', logo: null },
+]
+
+/* PLACEHOLDER TESTIMONIALS: replace with real customer quotes before launch. */
+export const testimonials = [
+  {
+    name: 'Placeholder Name',
+    business: 'Cafe Owner, Vadodara',
+    quote: {
+      en: 'Our guests notice the bottles before the menu. It feels like a small detail, but it makes the whole table look considered.',
+      gu: 'અમારા મહેમાનો મેનુ પહેલાં બોટલ જુએ છે. નાની વાત લાગે, પણ આખું ટેબલ વધુ સુંદર લાગે છે.',
+      hi: 'हमारे मेहमान मेनू से पहले बोतल देखते हैं। छोटी-सी बात लगती है, पर पूरी टेबल ज़्यादा सलीकेदार दिखती है।',
+    },
+  },
+  {
+    name: 'Placeholder Name',
+    business: 'Pharmacy, Anand',
+    quote: {
+      en: 'Reliable delivery every time, and the labels look sharp. Customers often ask where we got them made.',
+      gu: 'દર વખતે ભરોસાપાત્ર ડિલિવરી, અને લેબલ ખૂબ સરસ લાગે છે. ગ્રાહકો ઘણી વાર પૂછે છે કે આ ક્યાંથી બનાવડાવી.',
+      hi: 'हर बार भरोसेमंद डिलीवरी, और लेबल बेहद अच्छे दिखते हैं। ग्राहक अक्सर पूछते हैं कि ये कहाँ से बनवाईं।',
+    },
+  },
+  {
+    name: 'Placeholder Name',
+    business: 'Event Planner, Vasad',
+    quote: {
+      en: 'We ordered custom bottles for a corporate event at short notice. Simple process, beautiful result.',
+      gu: 'અમે ટૂંકા સમયમાં કોર્પોરેટ ઇવેન્ટ માટે કસ્ટમ બોટલ મંગાવી. સરળ પ્રક્રિયા, સુંદર પરિણામ.',
+      hi: 'हमने कम समय में एक कॉर्पोरेट इवेंट के लिए कस्टम बोतलें मँगवाईं। आसान प्रक्रिया, शानदार नतीजा।',
+    },
+  },
+]
+
+/* Gallery images (files live in /public/gallery/).
+ * To add a photo: drop it into /public/gallery/ and add a line below.
+ * `alt` describes the photo for screen readers and Google.
+ * `width`/`height` are the real pixel size (prevents layout jumps while loading). */
+export const gallery = [
+  { file: '01.jpg', width: 720, height: 1280, alt: 'Custom Waterfly bottle for Acao Artisanal Chocolates, held up inside the Acao store' },
+  { file: '02.jpg', width: 900, height: 1600, alt: 'Two custom-labelled bottles for The Desi Chinese on a restaurant table at night' },
+  { file: '03.jpg', width: 720, height: 1280, alt: 'Waterfly bottle with a printed bull logo at a specialty coffee bar' },
+  { file: '04.jpg', width: 720, height: 1280, alt: 'Make A Break 2.0 branded water bottle on a table' },
+  { file: '05.jpg', width: 720, height: 1280, alt: 'Farmacia Healthcare custom bottle held in front of the pharmacy' },
+  { file: '06.jpg', width: 720, height: 1280, alt: "God's Plan Brew & Bistro custom-labelled bottle inside the cafe" },
+  { file: '07.jpg', width: 720, height: 1280, alt: 'Patel Sev-Usad branded water bottle outside the shop' },
+  { file: '08.jpg', width: 720, height: 1280, alt: 'Clear bottle with a gold Legacy label held in hand' },
+  { file: '09.jpg', width: 720, height: 1280, alt: '200 ml Waterfly bottle with a Wakefit label' },
+  { file: '10.jpg', width: 720, height: 1280, alt: 'CafeIN Akshar Chowk custom-labelled water bottle' },
+  { file: '11.jpg', width: 1200, height: 1600, alt: 'Reva branded water bottle held up indoors' },
+  { file: '12.jpg', width: 960, height: 1280, alt: 'Three sizes of Reva branded bottles on a counter' },
+  { file: '13.jpg', width: 899, height: 1599, alt: '1 litre Reva branded bottle on a wooden table' },
+  { file: '14.jpg', width: 960, height: 1280, alt: 'Suma branded bottle with a minimal grey label beside a plant' },
+  { file: '15.jpg', width: 720, height: 1280, alt: 'Custom bottle held in front of the Times Cafe sign' },
+  { file: '16.jpg', width: 720, height: 1280, alt: 'Waterfly bottle at GSFC University School of Technology' },
+  { file: '17.jpg', width: 960, height: 1280, alt: 'Hariom Dalbati Vasad Wala custom-labelled bottle with branch details' },
+].map((img) => ({
+  ...img,
+  src: `/gallery/${img.file}`,
+  full: `/gallery/${img.file}`,
+}))
