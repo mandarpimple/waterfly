@@ -16,16 +16,19 @@ npm run build    # production build into /dist (upload this folder to any static
 | --- | --- |
 | All text (English / Gujarati / Hindi) | `src/i18n/translations.js` |
 | Phone, WhatsApp, Instagram | `src/data/site.js` → `site` |
-| Client names / logos in the scrolling strip | `src/data/site.js` → `clients` |
+| Client names (+ the photo shown when hovering a name) | `src/data/site.js` → `clients` |
+| Quick-try names in the label studio | `src/data/site.js` → `sampleBrands` |
 | Bottle sizes in the quote form | `src/data/site.js` → `bottleSizes` (+ label under `sizes` in translations) |
+| Sizes the 3D bottle morphs through | `src/journey/sizes.js` |
 | Testimonials (currently **placeholders**) | `src/data/site.js` → `testimonials` |
 | Gallery photos | `src/data/site.js` → `gallery` |
-| Photo in the "How it works" circle | `src/components/HowItWorks.jsx` → `photo` |
 | Form submission (WhatsApp now, email/backend later) | `src/lib/submitQuote.js` |
-| Colours / fonts | `tailwind.config.js` (`sea` = brand blue) |
+| 3D bottle: shape, sticker artwork, motion per chapter | `src/journey/scene.js` |
+| Chapter layouts | `src/journey/Chapters.jsx` + `src/index.css` |
+| Colours / fonts | `src/index.css` (`:root` tokens; font is Manrope, loaded in `index.html`) |
 
-Page order: Hero → client strip → About → How it works → Why Waterfly → Gallery → Testimonials → Contact → Footer.
-The bottles and water splashes are drawn in code (`ProductBottle.jsx`, `Splash.jsx`).
+Page order (one scroll journey; a 3D bottle travels through it): Hero → Pure water → Label studio (type your name) → Sizes → Three steps → In the wild (photos) → Clients → Kind words → Quote → Footer.
+The bottle is drawn with three.js, loaded after first paint. Each chapter has an empty `.slot` box in its grid and the bottle flies into it. Without WebGL, real bottle photos show in the slots instead.
 
 ## Images to add in `/public`
 
