@@ -6,7 +6,7 @@ const JourneyContext = createContext(null)
 
 export function JourneyProvider({ children }) {
   const [brand, setBrand] = useState('')
-  const [sticker, setSticker] = useState('clear')
+  const [sticker, setSticker] = useState('blue')
   const [sizeIdx, setSizeIdx] = useState(2)
   // bumped to replay the print animation even when the name did not change
   const [printTick, setPrintTick] = useState(0)

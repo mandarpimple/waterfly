@@ -365,7 +365,7 @@ export function createBottleScene(canvas, { reduce = false, onSize } = {}) {
   /* ---------------- label state + print sweep */
   const logo = new Image()
   logo.src = '/logo.png'
-  const label = { name: 'Your Brand', style: 'clear', sizeIdx: 2 }
+  const label = { name: 'Your Brand', style: 'blue', sizeIdx: 2 }
   const off = document.createElement('canvas')
   off.width = LW
   off.height = LH

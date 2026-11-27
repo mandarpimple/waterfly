@@ -33,7 +33,7 @@ export default function BottleCanvas() {
         if (disposed || !ref.current) return
         const s = createBottleScene(ref.current, { reduce: prefersReducedMotion(), onSize: setSizeIdx })
         // catch up with anything typed while three.js was loading
-        if (latest.current.sticker !== 'clear') s.setSticker(latest.current.sticker)
+        if (latest.current.sticker !== 'blue') s.setSticker(latest.current.sticker)
         s.setBrand(latest.current.brand, false)
         scene.current = s
         root.classList.add('gl-on')
