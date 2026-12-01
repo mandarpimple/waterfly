@@ -19,7 +19,7 @@ Not a water brand: a branding surface. The bottle is the customer's identity on 
 - Ordering flow: share size + quantity → send logo and business name → Waterfly designs, labels and delivers.
 - Sizes offered: 200 ml, 500 ml, 700 ml, 1 litre (plus "other / not sure").
 - Delivery area: Vadodara, Anand, Vasad.
-- Contact (confirmed by the user 2026-11-27, matches the printed labels): phone/WhatsApp 9376843845, Instagram @waterfly_sj. The old site values (+91 63591 23765, @waterfly_sk) are wrong and must be replaced. Quote form opens WhatsApp with a prefilled message (`src/lib/submitQuote.js`).
+- Contact (changed by the user 2026-12-02): phone/WhatsApp +91 63591 23765, Instagram @waterfly.in (https://instagram.com/waterfly.in). These replace the earlier 9376843845 / @waterfly_sj. Quote form opens WhatsApp with a prefilled message (`src/lib/submitQuote.js`).
 - The real bottle: clear PET bullet shape (long straight body, long dome shoulder, short neck, ribbed white cap, petaloid foot). Labels are tall front stickers (clear with printed ink, or opaque white/colour), brand often vertical, with "Specially packed for", "Premium Drinking Water by MKT: Waterfly", net qty, Waterfly badge, "For customization: 9376843845", "@WATERFLY_SJ", "Crush the bottle after use".
 
 ## Capabilities and Constraints

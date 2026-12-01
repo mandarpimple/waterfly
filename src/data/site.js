@@ -8,12 +8,12 @@ export const site = {
   // Put your logo at /public/logo.png (the circular navy badge).
   logo: '/logo.png',
 
-  whatsappNumber: '919376843845',
+  whatsappNumber: '916359123765',
   whatsappMessage: "Hi Waterfly, I'd like a quote for custom bottles.",
-  phoneDisplay: '+91 93768 43845',
-  phoneHref: 'tel:+919376843845',
-  instagramHandle: '@waterfly_sj',
-  instagramUrl: 'https://instagram.com/waterfly_sj',
+  phoneDisplay: '+91 63591 23765',
+  phoneHref: 'tel:+916359123765',
+  instagramHandle: '@waterfly.in',
+  instagramUrl: 'https://instagram.com/waterfly.in',
 }
 
 export const waLink = (message = site.whatsappMessage) =>

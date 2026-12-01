@@ -174,10 +174,10 @@ function paintLabel(ctx, { name, size, style, logo }) {
   ctx.font = F(800, 25)
   ctx.fillText('MKT: Waterfly', 162, by + 68)
   ctx.font = F(700, 21)
-  ctx.fillText('@WATERFLY_SJ', 162, by + 98)
+  ctx.fillText('@WATERFLY.IN', 162, by + 98)
   ctx.textAlign = 'center'
   ctx.font = F(800, 23)
-  ctx.fillText('For customization: 9376843845', W / 2, by + 150)
+  ctx.fillText('For customization: 6359123765', W / 2, by + 150)
   ctx.fillStyle = c.soft
   ctx.font = F(500, 17)
   ctx.fillText('Crush the bottle after use', W / 2, by + 180)
